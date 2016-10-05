@@ -1,0 +1,53 @@
+Movie: The Marinovich Project
+Dad: Mark Marinovich
+Son: Todd Marinovich
+
+
+- Trained his son a crazy amount as he wanted him to play football too
+- People said that it was harmful the way he was training his son
+- Started training for football, didn't get to experience the things that other kids did.
+- Was afraid of his dad because of the way he carried himself, he didn't think that he would do something physical just his intimidating presence.]
+- Would tell his son to run home from every practice following him on the way
+- Todd loved playing football
+- Mark and Todd had more of a coach/son relationship than a father/son
+- When he was young he got into higher athletic programs, such as being a freshman playing on the varsity team, and being 12 and playing with kids 18/19.
+-  Media was obsessing over Todd's diet?
+- Media put Todd on a pedestal, forcing him to live up to the expectations they set up.
+- Family divorced
+- Now that the father was in charged forced to move to a different school
+- Started to smoke pot to the point where kids teased his about it.
+-USC or Stanford
+- Todd chose USC
+- "He was destined to be quarterback at USC, whether he wanted it or not."
+- First time he walked on the field must have been a lot of pressure
+- He doesn't have the option of not being perfect
+- Became a seasoned quarterback after 5-6 games
+- He won the rose bowl (The greatest achievement of college football at the time)
+- People wanted to be around him, even if people would sort of bribe him
+- He had a guy who'd bring drugs just to be his buddy
+- Separated his party life and football life
+- Had antagonistic battles with his coach; Larry Smith. About things like why did he change the play even if it was successful
+- Washington game was a disaster and a battle between Mark Smith and Marinovich.
+- Marinovich suspended for a game because he skipped classes.
+- Backup quarterback Shane Smith
+- Todd Marinovich starts receiving boos from the audience, hard times for him.
+- People wanted to see Todd fail because he was a "test tube athlete"
+- He didn't want to be Todd Marinovich, the stress was finally getting to him.
+- His dad wasn't as active role model as he was in his early life.
+- UCLA Rival game
+- The rivalry between Larry Smith and Todd Marinovich started to get really bad.
+- Marinovich to be removed from USC because of the sort of rivalry between Todd and Larry.
+- Todd Marinovich taken into custody for cocaine possession. (Gave a bad reputation for a kid who won the rose bowl out of college football and a foot within the NFL draft.)
+- Todd Marinovich and his family under heavy stress with the cocaine possession
+-Todd goes into a drug rehabilitation program
+-Todd’s off field life was too big of a risk for teams to pick him up.
+- Mark Marinovich get his son into NFL training program with a martial artist to have him physically tuned, emotionally tuned and ready for the game.
+- 1st Round 24th Selection Los Angeles Raiders picked Todd Marinovich, they felt he was ready for the professional game.
+- Todd Marinovich wanted to be the bad boy because the team was associated with that “bad boy” life style.
+- He started on 3rd string so it was assumed that he would just come along to travel the road.
+- He was stuck around the same people, so he never really “grew up” he fell back into the bad habits that he had before.
+- He still should have been in college, and he hadn’t fully grown up.
+- Marinovich scheduled to play in game 16 after basically on the bench for 15 games.
+- Raiders needed a new quarterback and the coaching staff wanted to use Marinovich.
+- Marinovich and the Raiders won the New York Giants and his dad (Mark) finally said that he is proud of him saying that he exceeded his wildest expectations.
+- After that Marinovich was never the same after that, he was off the tracks and ends up going into a relapse.
